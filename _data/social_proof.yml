@@ -62,5 +62,6 @@ evenements:
   - "Séparation, divorce"
   - "Perte d'autonomie"
   - "Situation de syllogomanie, insalubrité"
+  - "Intervention après sinistre"
 
 types_lieux: "Maison, appartement, dépendances"
