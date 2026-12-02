@@ -105,8 +105,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   position: sticky; top: 0; z-index: 50;
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 82px; }
-.logo { text-decoration: none; display: flex; align-items: center; }
-.logo-img { width: auto; height: 50px; display: block; }
+.logo { flex-shrink: 0; text-decoration: none; display: flex; align-items: center; }
+.logo-img { max-width: none; width: auto; height: 50px; display: block; }
 
 .burger { display: none; background: none; border: 0; padding: 0.5rem; cursor: pointer; }
 .burger span { display: block; width: 26px; height: 3px; background: var(--bleu-nuit); margin: 5px 0; border-radius: 2px; }
@@ -400,7 +400,8 @@ section { padding: 3.5rem 0; }
   .avant-apres-grille { grid-template-columns: 1fr; gap: 2rem; }
 }
 
-@media (max-width: 760px) {
+/* Menu mobile dès que le menu complet ne tient plus à côté du logo */
+@media (max-width: 1080px) {
   .burger { display: block; }
   .nav-principale { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-top: 1px solid var(--bordure); box-shadow: var(--ombre-forte); }
   .nav-principale.ouvert { display: block; }
@@ -410,7 +411,9 @@ section { padding: 3.5rem 0; }
   .sous-menu { position: static; width: 100%; box-shadow: none; border: 0; background: transparent; border-left: 3px solid var(--bleu-clair); border-radius: 0; padding: 0.25rem 0 0.25rem 0.9rem; min-width: 0; }
   .a-sous-menu:hover > .sous-menu { display: none; }
   .a-sous-menu.ouvert > .sous-menu { display: block; }
+}
 
+@media (max-width: 760px) {
   .header-inner { min-height: 68px; }
   .logo-img { height: 40px; }
 
