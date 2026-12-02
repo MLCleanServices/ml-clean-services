@@ -1,5 +1,7 @@
 ---
 title: "Comment aider un proche atteint du syndrome de Diogène ?"
+date: 2026-07-10
+last_modified_at: 2026-09-04
 accroche: >-
   Ce qu'il faut faire, et surtout ne pas faire, quand un parent ou un
   voisin vit dans un logement envahi.

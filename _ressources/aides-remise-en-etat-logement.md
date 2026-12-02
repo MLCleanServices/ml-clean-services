@@ -1,5 +1,7 @@
 ---
 title: "Quelles aides pour remettre en état le logement d'une personne en difficulté ?"
+date: 2026-07-10
+last_modified_at: 2026-09-04
 accroche: >-
   CCAS, caisses de retraite, tutelles : les pistes de financement à explorer
   quand le coût est un obstacle.

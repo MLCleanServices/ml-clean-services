@@ -71,6 +71,12 @@ blockquote {
 }
 .skip-link:focus { left: 0; }
 
+/* Contour de sélection au clavier */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--bleu-nuit); outline-offset: 2px; }
+.faq-item summary:focus-visible { outline-offset: -3px; }
+.site-footer a:focus-visible, .bloc-pros a:focus-visible, .skip-link:focus-visible { outline-color: #fff; }
+.skip-link:focus-visible { outline-offset: -4px; }
+
 /* ── Boutons ── */
 .bouton {
   display: inline-block; padding: 0.75rem 1.6rem; border-radius: 7px;
@@ -138,7 +144,7 @@ blockquote {
   position: relative;
   background-image:
     linear-gradient(100deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.90) 42%, rgba(255,255,255,0.55) 68%, rgba(255,255,255,0.35) 100%),
-    url("../img/hero-interieur.jpg");
+    url("../img/hero-interieur.webp");
   background-size: cover;
   background-position: center right;
   padding: 5rem 0 5.5rem;
@@ -375,7 +381,7 @@ section { padding: 3.5rem 0; }
 .footer-logo-img { width: 48px; height: auto; display: block; margin-bottom: 0.6rem; }
 .footer-logo { font-size: 1.25rem; color: #fff; margin: 0; }
 .footer-slogan { color: var(--vert); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin: 0.25rem 0 0.75rem; }
-.footer-titre { font-size: 0.95rem; color: #fff; text-transform: uppercase; letter-spacing: 0.05em; }
+.footer-titre { font-size: 0.95rem; line-height: 1.25; font-weight: 800; margin: 0.83em 0; color: #fff; text-transform: uppercase; letter-spacing: 0.05em; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin: 0.4rem 0; font-size: 0.92rem; }
 .site-footer a { color: #c8d8e6; text-decoration: none; }
@@ -415,7 +421,7 @@ section { padding: 3.5rem 0; }
     padding: 2.75rem 0 3rem;
     background-image:
       linear-gradient(180deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.90) 65%, rgba(255,255,255,0.72) 100%),
-      url("../img/hero-interieur.jpg");
+      url("../img/hero-interieur.webp");
   }
   .cta-inner { flex-direction: column; align-items: flex-start; }
   section { padding: 2.5rem 0; }

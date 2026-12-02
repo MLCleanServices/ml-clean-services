@@ -18,6 +18,8 @@ sous 72 h**, sans engagement.
 
 **Par téléphone** : {% if site.data.contact.telephone != "" %}[{{ site.data.contact.telephone }}](tel:{{ site.data.contact.telephone_lien }}){% else %}*numéro en cours d'installation*<!-- À REMPLACER : téléphone -->{% endif %}
 
+{% if site.data.contact.horaires %}**Horaires** : {{ site.data.contact.horaires }}{% endif %}
+
 **Par email** : {% if site.data.contact.email != "" %}[{{ site.data.contact.email }}](mailto:{{ site.data.contact.email }}){% else %}*adresse en cours d'installation*<!-- À REMPLACER : email -->{% endif %}
 
 **Zone d'intervention** : {{ site.data.contact.zone }}

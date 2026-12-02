@@ -10,7 +10,7 @@ Les dégradés (grad-bleu, grad-vert) sont définis une fois dans le layout defa
 {% if theme == "accompagnement" %}{% assign grad = "grad-vert" %}{% else %}{% assign grad = "grad-bleu" %}{% endif %}
 <div class="visuel {{ include.classe }}">
   {% if include.image and include.image != "" %}
-  <img src="{{ include.image | relative_url }}" alt="{{ include.titre | escape }}" loading="lazy">
+  <img src="{{ include.image | relative_url }}" alt="{{ include.titre | escape }}" width="1400" height="933" loading="lazy">
   {% else %}
   <svg class="visuel-ph" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{{ include.titre | escape }}">
     <rect width="800" height="500" fill="url(#{{ grad }})"/>

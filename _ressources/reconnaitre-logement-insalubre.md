@@ -1,5 +1,7 @@
 ---
 title: "Reconnaître un logement insalubre : les signes qui doivent alerter"
+date: 2026-07-10
+last_modified_at: 2026-09-04
 accroche: >-
   Humidité, déchets, nuisibles, isolement de l'occupant : savoir repérer
   une situation d'insalubrité et savoir à qui la signaler.

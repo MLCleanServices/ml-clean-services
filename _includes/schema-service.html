@@ -1,0 +1,16 @@
+{%- comment -%}
+Données structurées « Service » (prestations et villes).
+Usage : {% include schema-service.html ville="Bergerac" %} (ville facultative)
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | normalize_whitespace | jsonify }},
+  "url": "{{ page.url | absolute_url }}",
+  "provider": { "@id": "{{ site.url }}{{ site.baseurl }}/#entreprise" },
+  {% if include.ville %}"areaServed": { "@type": "City", "name": {{ include.ville | jsonify }} }
+  {% else %}"areaServed": {{ site.data.contact.zone | jsonify }}{% endif %}
+}
+</script>

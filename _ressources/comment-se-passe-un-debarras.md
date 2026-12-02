@@ -1,5 +1,7 @@
 ---
 title: "Débarras de logement : comment ça se passe concrètement ?"
+date: 2026-07-10
+last_modified_at: 2026-09-04
 accroche: >-
   De la première visite au logement vide : les étapes, les délais, et les
   questions à poser avant de signer un devis.

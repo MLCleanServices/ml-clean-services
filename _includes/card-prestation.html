@@ -17,6 +17,6 @@ Usage : {% include card-prestation.html pole=p index=forloop.index %}
       {% endfor %}
     </ul>
     {% endif %}
-    <a class="lien-fleche" href="{{ include.pole.url | relative_url }}">En savoir plus</a>
+    <a class="lien-fleche" href="{{ include.pole.url | relative_url }}">{% case include.pole.slug %}{% when "debarras-vidage" %}Découvrir le débarras{% when "nettoyage-desinfection" %}Découvrir le nettoyage{% when "accompagnement" %}Découvrir l'accompagnement{% else %}Découvrir cette prestation{% endcase %}</a>
   </div>
 </article>

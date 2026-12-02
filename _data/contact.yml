@@ -5,6 +5,10 @@ telephone: "07 57 18 80 65"
 telephone_lien: "+33757188065"
 email: "mlcleanservices24@gmail.com"
 
+horaires: "Du lundi au vendredi, 9h-18h"
+# Même information au format Google (données structurées) : modifier les deux ensemble.
+horaires_google: "Mo-Fr 09:00-18:00"
+
 # Le formulaire de devis est géré par Tally (voir _includes/form-devis.html),
 # se modifie directement dans Tally, pas ici.
 

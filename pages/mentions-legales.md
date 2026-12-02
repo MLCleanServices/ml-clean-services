@@ -14,7 +14,7 @@ Siège social : 484 route du Coderc, 24200 Carsac-Aillac
 SIRET : 106 724 412 00015
 RCS : Bergerac 106 724 412
 N° TVA intracommunautaire : FR13 106724412 
-Capital social : 
+Capital social : 2 000 €
 
 Directrice de la publication : Magalie Gabriel
 

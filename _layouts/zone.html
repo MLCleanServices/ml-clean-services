@@ -2,6 +2,8 @@
 layout: default
 ---
 {%- comment -%} Gabarit des futures pages « zones d'intervention » (phase 2) {%- endcomment -%}
+{% assign ville = page.title | replace: "Débarras et nettoyage à ", "" %}
+{% include schema-service.html ville=ville %}
 <article>
   <header class="entete-page">
     <div class="conteneur">

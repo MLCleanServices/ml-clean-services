@@ -32,4 +32,4 @@ Guides pratiques gratuits : aider un proche atteint du syndrome de Diogène, fin
 
 ## Contact
 
-Téléphone : {{ site.data.contact.telephone }} · Email : {{ site.data.contact.email }} · Site : {{ site.url }}
+Téléphone : {{ site.data.contact.telephone }} ({{ site.data.contact.horaires | downcase }}) · Email : {{ site.data.contact.email }} · Site : {{ site.url }}

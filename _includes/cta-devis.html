@@ -4,6 +4,7 @@
       <h2>Parlons de votre situation</h2>
       <p>Visite gratuite sur place, devis clair sous 72 h, intervention sur mesure.<br>
       Sans engagement, et toujours dans le respect des lieux et des personnes.</p>
+      {% if site.data.contact.horaires %}<p>Joignables par téléphone : {{ site.data.contact.horaires | downcase }}.</p>{% endif %}
     </div>
     <div class="cta-actions">
       <a class="bouton bouton-plein" href="{{ '/contact/' | relative_url }}">Demander un devis gratuit</a>

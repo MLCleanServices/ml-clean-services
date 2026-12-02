@@ -17,6 +17,9 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "{{ site.url }}{{ site.baseurl }}/#entreprise",
+    "logo": "{{ '/assets/img/logo.png' | absolute_url }}",
+    "image": "{{ '/assets/img/og-image.jpg' | absolute_url }}",
     "name": "ML Clean Services",
     "legalName": "ML Clean Services (SAS)",
     "slogan": "Débarrassage • Nettoyage • Accompagnement",
@@ -24,6 +27,7 @@
     "url": "{{ site.url }}{{ site.baseurl }}/",
     {% if site.data.contact.telephone_lien != "" %}"telephone": "{{ site.data.contact.telephone_lien }}",{% endif %}
     {% if site.data.contact.email != "" %}"email": "{{ site.data.contact.email }}",{% endif %}
+    {% if site.data.contact.horaires_google %}"openingHours": "{{ site.data.contact.horaires_google }}",{% endif %}
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Sarlat-la-Canéda",

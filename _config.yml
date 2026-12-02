@@ -47,6 +47,8 @@ defaults:
       type: prestations
     values:
       layout: prestation
+      seo:
+        type: WebPage # évite « article de blog » ; le Service est déclaré dans le gabarit
   - scope:
       type: situations
     values:
@@ -60,10 +62,14 @@ defaults:
       type: zones
     values:
       layout: zone
+      seo:
+        type: WebPage
   - scope:
       type: ressources
     values:
       layout: page
+      seo:
+        type: Article
   - scope:
       path: ""
     values:

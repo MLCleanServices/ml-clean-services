@@ -1,7 +1,7 @@
 <footer class="site-footer">
   <div class="conteneur footer-grille">
     <div>
-      <img class="footer-logo-img" src="{{ '/assets/img/logo-embleme.png' | relative_url }}" alt="" width="48" height="52">
+      <img class="footer-logo-img" src="{{ '/assets/img/logo-embleme.webp' | relative_url }}" alt="" width="48" height="52">
       <p class="footer-logo">ML Clean <strong>Services</strong></p>
       <p class="footer-slogan">Débarrassage • Nettoyage • Accompagnement</p>
       <p>Entreprise de l'Économie Sociale et Solidaire.<br>
@@ -9,6 +9,9 @@
       <ul class="footer-contact">
         {% if site.data.contact.telephone != "" %}
         <li><a href="tel:{{ site.data.contact.telephone_lien }}">{{ site.data.contact.telephone }}</a></li>
+        {% endif %}
+        {% if site.data.contact.horaires %}
+        <li>{{ site.data.contact.horaires }}</li>
         {% endif %}
         {% if site.data.contact.email != "" %}
         <li><a href="mailto:{{ site.data.contact.email }}">{{ site.data.contact.email }}</a></li>
@@ -18,7 +21,7 @@
     </div>
 
     <div>
-      <h2 class="footer-titre">Nos prestations</h2>
+      <p class="footer-titre">Nos prestations</p>
       <ul>
         {% assign poles = site.prestations | sort: "ordre" %}
         {% for pole in poles %}
@@ -32,7 +35,7 @@
 
     {% if site.zones.size > 0 %}
     <div>
-      <h2 class="footer-titre">Zones d'intervention</h2>
+      <p class="footer-titre">Zones d'intervention</p>
       <ul>
         {% for zone in site.zones %}
         <li><a href="{{ zone.url | relative_url }}">{{ zone.title | replace: "Débarras et nettoyage à ", "" }}</a></li>
@@ -42,7 +45,7 @@
     {% endif %}
 
     <div>
-      <h2 class="footer-titre">Le site</h2>
+      <p class="footer-titre">Le site</p>
       <ul>
         {% for item in site.data.navigation.pied_de_page %}
         <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>

@@ -72,6 +72,8 @@ content:
       sort: [title]
     fields:
       - { name: title, label: "Titre", type: string, required: true }
+      - { name: date, label: "Date de publication", type: date }
+      - { name: last_modified_at, label: "Date de dernière mise à jour", type: date }
       - { name: accroche, label: "Accroche (courte phrase d'intro)", type: text, options: { rows: 2 } }
       - { name: description, label: "Description pour Google (invisible sur le site)", type: text, options: { rows: 3 } }
       - { name: body, label: "Texte de la page", type: rich-text }
@@ -229,6 +231,11 @@ content:
         required: true
         description: "Ex. : +33757188065, sans espace ni tiret"
       - { name: email, label: "Email de contact", type: string, required: true }
+      - { name: horaires, label: "Horaires de joignabilité (affichés sur le site)", type: string }
+      - name: horaires_google
+        label: "Horaires (format Google)"
+        type: string
+        description: "À modifier en même temps que les horaires affichés. Ex. : Mo-Fr 09:00-18:00"
       - { name: zone_courte, label: "Zone d'intervention (version courte)", type: string }
       - { name: zone, label: "Zone d'intervention (description complète)", type: string }
 
