@@ -16,11 +16,11 @@
 :root {
   /* Couleurs de la charte */
   --bleu-nuit: #1c3a5e;      /* header, footer, titres */
-  --bleu: #2e7fb5;           /* accents, liens */
+  --bleu: #276c9a;           /* accents, liens (5,7:1 sur blanc) */
   --bleu-clair: #e8f2f8;     /* fonds doux */
   --vert: #8cc63e;           /* vert de marque (logo) */
-  --vert-fonce: #6ba52f;     /* survols et aplats */
-  --vert-texte: #4e8228;     /* vert lisible sur fond clair (texte) */
+  --vert-fonce: #3d6a1f;     /* survol des boutons verts */
+  --vert-texte: #4a7c26;     /* vert lisible : texte sur fond clair, fond des boutons (5,0:1 avec du blanc) */
   --encre: #24313f;          /* texte titres */
   --texte: #3d4a5a;          /* texte courant */
   --fond: #ffffff;
@@ -83,7 +83,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   font-weight: 700; text-decoration: none; border: 2px solid transparent;
   cursor: pointer; font-size: 1rem; transition: background .15s, color .15s;
 }
-.bouton-plein { background: var(--vert); color: #fff; }
+.bouton-plein { background: var(--vert-texte); color: #fff; }
 .bouton-plein:hover { background: var(--vert-fonce); color: #fff; }
 .bouton-contour { border-color: var(--bleu-nuit); color: var(--bleu-nuit); background: transparent; }
 .bouton-contour:hover { background: var(--bleu-nuit); color: #fff; }
@@ -119,7 +119,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   white-space: nowrap;
 }
 .nav-lien:hover, .nav-declencheur[aria-expanded="true"] { color: var(--bleu); background: var(--bleu-clair); }
-.nav-cta { background: var(--vert); color: #fff !important; border-radius: 7px; padding: 0.6rem 1.25rem; margin-left: 0.4rem; }
+.nav-cta { background: var(--vert-texte); color: #fff !important; border-radius: 7px; padding: 0.6rem 1.25rem; margin-left: 0.4rem; }
 .nav-cta:hover { background: var(--vert-fonce); }
 .chevron { font-size: 0.7em; opacity: 0.8; }
 
@@ -152,10 +152,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .hero-contenu { max-width: 640px; }
 .hero-pilliers {
   display: inline-block; margin: 0 0 1.1rem;
-  background: linear-gradient(135deg, var(--bleu), #4f97c9); color: #fff;
+  background: linear-gradient(135deg, #225f88, var(--bleu)); color: #fff;
   padding: 0.5rem 1.3rem; border-radius: 7px;
   font-size: 0.85rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
-  box-shadow: 0 6px 16px rgba(46,127,181,0.25);
+  box-shadow: 0 6px 16px rgba(39,108,154,0.25);
 }
 .hero h1 {
   color: var(--bleu-nuit); margin: 0 0 1rem;
@@ -266,7 +266,7 @@ section { padding: 3.5rem 0; }
 .carte-numero {
   position: absolute; top: 0.75rem; left: 0.75rem;
   display: inline-flex; align-items: center; justify-content: center;
-  width: 40px; height: 40px; border-radius: 50%; background: var(--vert);
+  width: 40px; height: 40px; border-radius: 50%; background: var(--vert-texte);
   color: #fff; font-weight: 800; box-shadow: var(--ombre);
 }
 .carte-corps { padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
@@ -301,7 +301,7 @@ section { padding: 3.5rem 0; }
 .liste-etapes li { background: #fff; border-radius: var(--rayon); padding: 1.5rem; box-shadow: var(--ombre); }
 .etape-numero {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 38px; height: 38px; border-radius: 50%; background: var(--vert); color: #fff; font-weight: 800;
+  width: 38px; height: 38px; border-radius: 50%; background: var(--vert-texte); color: #fff; font-weight: 800;
 }
 .liste-etapes h3 { margin: 0.75rem 0 0.4rem; font-size: 1.05rem; }
 .liste-etapes p { margin: 0; font-size: 0.92rem; }
@@ -326,12 +326,12 @@ section { padding: 3.5rem 0; }
   cursor: pointer; font-weight: 700; color: var(--bleu-nuit);
   padding: 1rem 1.25rem; list-style: none;
 }
-.faq-item summary::before { content: "+ "; color: var(--vert); font-weight: 800; }
+.faq-item summary::before { content: "+ "; color: var(--vert-texte); font-weight: 800; }
 .faq-item[open] summary::before { content: "− "; }
 .faq-item p { padding: 0 1.25rem 1.1rem; margin: 0; }
 
 /* ── CTA devis ── */
-.cta-devis { background: linear-gradient(120deg, var(--vert-fonce), var(--vert)); color: #fff; }
+.cta-devis { background: linear-gradient(120deg, var(--vert-fonce), var(--vert-texte)); color: #fff; }
 .cta-devis h2, .bloc-pros h2 { margin-top: 0; }
 .cta-devis h2 { color: #fff; }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
