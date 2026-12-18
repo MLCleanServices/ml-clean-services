@@ -1,5 +1,6 @@
 ---
 title: "Syndrome de Diogène"
+titre_page: "Désencombrement et désinfection pour syndrome de Diogène"
 pole: nettoyage-desinfection
 accroche: >-
   Une prise en charge complète et sans jugement du logement, au rythme de la
@@ -12,7 +13,8 @@ description: >-
 
 Le syndrome de Diogène désigne une situation où une personne accumule
 massivement des objets ou des déchets dans son logement et néglige son
-entretien, souvent en lien avec un isolement social important. Ce n'est **ni
+entretien, souvent en lien avec un isolement social important. Il conduit à
+une accumulation extrême et parfois à l'insalubrité du logement. Ce n'est **ni
 de la paresse, ni un choix** : c'est une situation de souffrance, qui demande
 une réponse à la fois professionnelle et profondément humaine.
 
@@ -41,7 +43,8 @@ Vider et nettoyer « de force » un logement Diogène est presque toujours un
 2. **Associer la personne**, chaque fois que possible, elle participe aux
    décisions : ce qu'on garde, ce qu'on donne, ce qu'on jette. Les documents
    et objets personnels importants sont systématiquement préservés.
-3. **Intervenir avec méthode**, débarras, tri sélectif, nettoyage en
+3. **Intervenir avec méthode**, évacuation des déchets liés au syndrome de
+   Diogène, débarras, tri sélectif, nettoyage en
    profondeur puis désinfection, pièce par pièce, avec du matériel
    professionnel adapté.
 4. **Assurer l'après**, point de suivi, compte rendu aux prescripteurs,

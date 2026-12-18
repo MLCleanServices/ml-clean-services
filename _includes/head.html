@@ -4,7 +4,10 @@
 
   {%- comment -%} Titre, description, Open Graph, canonical : générés par jekyll-seo-tag
   à partir du front-matter de chaque page. {%- endcomment -%}
-  {% seo %}
+  {%- comment -%} titre_page (facultatif) : titre plus complet pour Google et le H1,
+  le titre court restant utilisé dans le menu, les cartes et le fil d'Ariane. {%- endcomment -%}
+  {% if page.titre_page %}<title>{{ page.titre_page }} | {{ site.title }}</title>
+  {% seo title=false %}{% else %}{% seo %}{% endif %}
 
   {%- comment -%} La calligraphie des titres (Style Script) est auto-hébergée dans
   style.css (@font-face) : aucune requête vers Google au chargement de la page. {%- endcomment -%}

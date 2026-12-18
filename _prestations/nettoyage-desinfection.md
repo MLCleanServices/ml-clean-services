@@ -1,5 +1,6 @@
 ---
 title: Nettoyage & Désinfection
+titre_page: Nettoyage extrême et désinfection, syndrome de Diogène
 ordre: 2
 image: /assets/img/nettoyage-logement-dordogne.jpg
 accroche: Remettre un logement en état, du nettoyage de fond et extrême à la
@@ -14,23 +15,26 @@ points:
   - Nettoyage approfondi, produits ÉCO respectueux de la santé et de
     l'environnement
 ---
-Un logement très dégradé ne se nettoie pas comme un logement ordinaire. Il faut
+ML Clean Services est spécialisée dans les **interventions de nettoyage
+extrême**. Un logement très dégradé ne se nettoie pas comme un logement ordinaire. Il faut
 du matériel adapté, des protocoles rigoureux, et surtout une approche humaine,
 car derrière un logement en souffrance, il y a presque toujours **une personne
 en difficulté**.
 
 ## Nos 3 Niveaux d'Intervention
 
-### Nettoyage de fond et extrême
+### Grand nettoyage de logement : nettoyage de fond et extrême
 
 Quand un logement a été négligé pendant des mois ou des années : nettoyage
-complet de toutes les surfaces, cuisine et sanitaires en profondeur,
+complet d'intérieur, de toutes les surfaces, cuisine et sanitaires en profondeur,
 élimination des odeurs. L'objectif est simple : rendre le logement à nouveau
 agréable à vivre, ou prêt pour une relocation ou une vente.
 
-### Désinfection après syndrome de Diogène ou insalubrité
+### Désencombrement et désinfection pour syndrome de Diogène ou insalubrité
 
-Débarras, élimination des nuisibles s'il y a lieu, désinfection, nettoyage en
+Le syndrome de Diogène conduit à une accumulation extrême et parfois à
+l'insalubrité du logement. Nous proposons l'évacuation des déchets liés au
+syndrome de Diogène, puis la remise en état complète : débarras, élimination des nuisibles s'il y a lieu, désinfection, nettoyage en
 profondeur avec produit Ecocert, Certibiocide désinfectant, Certibiocide
 nuisible. Nous intervenons méthodiquement, pièce par pièce, jusqu'à ce que le
 logement soit **assaini et de nouveau habitable**.

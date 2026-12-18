@@ -12,7 +12,8 @@ description: >-
 ---
 
 Découvrir qu'un parent, un ami ou un voisin vit dans un logement envahi de
-déchets et d'objets est un choc. La première réaction, vouloir tout nettoyer
+déchets et d'objets est un choc. Le syndrome de Diogène conduit à une accumulation extrême et
+parfois à l'insalubrité du logement. La première réaction, vouloir tout nettoyer
 immédiatement, est aussi la plus contre-productive. Voici ce que notre
 expérience de terrain nous a appris.
 

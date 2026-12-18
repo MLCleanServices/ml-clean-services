@@ -25,6 +25,10 @@ content:
       default: { sort: ordre, order: asc }
     fields:
       - { name: title, label: "Titre", type: string, required: true }
+      - name: titre_page
+        label: "Titre complet (Google et haut de page)"
+        type: string
+        description: "Facultatif. Le « Titre » court reste utilisé dans le menu et les cartes."
       - name: ordre
         label: "Ordre d'affichage"
         type: number
