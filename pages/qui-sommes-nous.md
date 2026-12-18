@@ -37,6 +37,11 @@ serve un projet de vie.**
 
 ## L'Équipe Fondatrice
 
+<figure class="photo-equipe">
+  <img src="{{ '/assets/img/equipe-fondatrice.webp' | relative_url }}" alt="Magalie et Laurent, souriants, tiennent le certificat de participation remis à ML Clean." width="588" height="882" loading="lazy">
+  <figcaption>Magalie et Laurent, fondateurs de ML Clean Services.</figcaption>
+</figure>
+
 ### Laurent
 
 25 ans d'expériences diverses en tant qu'Éducateur Spécialisé auprès de
